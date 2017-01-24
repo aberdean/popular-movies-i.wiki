@@ -27,5 +27,5 @@ This guideline acts as the official document to follow in your projects. Udacity
 # Google Play
 ## Content Policies
 - All content is safe for work content.
-- App adheres to the Google Play Store App policies.
+- App adheres to the [Google Play Store App policies](https://play.google.com/about/developer-content-policy/).
 - App’s code follows standard Java/Android Style Guidelines.
