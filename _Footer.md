@@ -1,1 +1,1 @@
-Copyright (c) 2017 Udacity
+All the material in this wiki is from Udacity
